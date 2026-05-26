@@ -1,0 +1,12 @@
+.env
+__pycache__/
+*.py[cod]
+
+.cache/
+chroma_store/
+bm25_cache/
+repos/
+demo_workspace/
+
+.DS_Store
+.streamlit/credentials.toml
